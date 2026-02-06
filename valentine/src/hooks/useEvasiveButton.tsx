@@ -21,13 +21,13 @@ function intersects(a: Rect, b: Rect) {
 
 export function useEvasiveButton(options: {
     enabled: boolean;
-    containerRef: React.RefObject<HTMLElement>;
-    buttonRef: React.RefObject<HTMLElement>;
+    containerRef: React.RefObject<HTMLElement | null>;
+    buttonRef: React.RefObject<HTMLElement | null>;
     threshold?: number;
     padding?: number;
     topSafe?: number;
 
-    avoidRef?: React.RefObject<HTMLElement>;
+    avoidRef?: React.RefObject<HTMLElement | null>;
     avoidPadding?: number;
 }) {
     const { enabled, containerRef, buttonRef, avoidRef } = options;
