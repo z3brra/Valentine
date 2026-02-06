@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+    front:
+        build:
+            context: /home/admin/Valentine
+            dockerfile: docker/Dockerfile.front
+        container_name: valentine_front
+        restart: unless-stopped
+        ports:
+            - "3014:80"
+        networks:
+            - valentine_net
+
+networks:
+    valentine_net:
+        driver: bridge
